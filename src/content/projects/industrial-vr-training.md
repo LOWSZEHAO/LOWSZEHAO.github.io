@@ -26,8 +26,8 @@ technologies:
   - HTTP / REST integration
 
 role: >-
-  VR Developer (R&D) at VirtualX. I build these simulations, engineer and maintain the
-  reusable C++ XR framework components and interaction systems underneath them, and do the
+  VR Developer (R&D) at VirtualX. I built these simulations, engineered and maintained the
+  reusable C++ XR framework components and interaction systems underneath them, and did the
   OpenXR troubleshooting across PC VR and standalone headsets.
 
 cover: projects/vr-training/worksite-safety.jpg
@@ -108,18 +108,18 @@ Across all four, the same systems are doing the work:
 
 ## My role
 
-I am a VR Developer (R&D) at VirtualX, and have been since March 2024. On this work I:
+VR Developer (R&D) at VirtualX, from March 2024 to December 2026. On this work I:
 
-- Build the simulations themselves — translating the written procedure into interactive,
+- Built the simulations themselves — translating the written procedure into interactive,
   assessable training.
-- Engineer and maintain the **reusable C++ XR framework components and interaction systems**
-  underneath them, so each new module extends a shared layer rather than restarting from the
-  template.
-- Implement simulation logic, training workflows and the interactive scenarios that have to
+- Engineered and maintained the **reusable C++ XR framework components and interaction
+  systems** underneath them, so each new module extended a shared layer rather than
+  restarting from the template.
+- Implemented simulation logic, training workflows and the interactive scenarios that had to
   match the operational procedure they teach.
-- Do the technical R&D and OpenXR troubleshooting across Windows PC VR and Android standalone
-  headsets.
-- Contribute the HTTP/API integration, session management and application data-tracking that
+- Did the technical R&D and OpenXR troubleshooting across Windows PC VR and Android
+  standalone headsets.
+- Contributed the HTTP/API integration, session management and application data-tracking that
   turn a run into a record of what the trainee actually did.
 
 This is team work at a company, not a solo project. What I claim here is my own contribution;

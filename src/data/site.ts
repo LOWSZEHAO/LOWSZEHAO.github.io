@@ -42,8 +42,8 @@ export const site = {
   /** The understated availability line. Deliberately not the headline. */
   location: 'Malaysia',
   availability:
-    'Open to gameplay programming, XR and simulation roles — based in Malaysia, ' +
-    'open to relocation and remote.',
+    'Open to gameplay programming, XR and simulation, and project coordination ' +
+    'roles — based in Malaysia, open to relocation and remote.',
 
   /**
    * Shown beside the location in the footer. Applications are going out
@@ -105,11 +105,11 @@ export const experience: ExperienceEntry[] = [
     period: 'March 2024 – December 2026',
     location: 'Malaysia',
     points: [
-      'Build Unreal Engine 5 VR training simulations that turn industrial Standard Operating Procedures into interactive, realistic training.',
-      'Engineer and maintain reusable C++ XR framework components and VR interaction systems, so simulation work scales across projects rather than restarting each time.',
-      'Implement simulation logic, training workflows and interactive scenarios against the operational procedures they are meant to teach.',
-      'Carry out technical R&D and troubleshoot OpenXR applications across Windows PC VR and Android standalone headsets.',
-      'Contribute to HTTP/API integration, session management and application data-tracking for VR training systems.',
+      'Built Unreal Engine 5 VR training simulations that turn industrial Standard Operating Procedures into interactive, realistic training.',
+      'Engineered and maintained reusable C++ XR framework components and VR interaction systems, so simulation work scaled across projects rather than restarting each time.',
+      'Implemented simulation logic, training workflows and interactive scenarios against the operational procedures they were meant to teach.',
+      'Carried out technical R&D and troubleshooting for OpenXR applications across Windows PC VR and Android standalone headsets.',
+      'Contributed to HTTP/API integration, session management and application data-tracking for VR training systems.',
     ],
   },
   {
