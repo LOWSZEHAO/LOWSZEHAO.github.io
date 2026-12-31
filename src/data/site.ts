@@ -96,13 +96,13 @@ export const site = {
 /*
  * Professional history. Kept deliberately close to the wording on the CV, so a
  * recruiter reading both does not find two different accounts of the same job.
- * Nothing here names a client - see CHECKLIST.md on why.
+ * Change one and change the other, including the PDF in public/cv/.
  */
 export const experience: ExperienceEntry[] = [
   {
     role: 'VR Developer (R&D)',
     employer: 'VirtualX',
-    period: 'March 2024 – Present',
+    period: 'March 2024 – December 2026',
     location: 'Malaysia',
     points: [
       'Build Unreal Engine 5 VR training simulations that turn industrial Standard Operating Procedures into interactive, realistic training.',
@@ -114,14 +114,14 @@ export const experience: ExperienceEntry[] = [
   },
   {
     role: 'Freelance Gameplay Programmer',
-    // No client named: HIGAN is the project, not the company.
-    employer: null,
-    period: 'Apr 2026 – Sep 2026',
+    employer: 'ZyenArt Studio',
+    period: 'Apr 2026 – Present',
     location: 'Malaysia',
     points: [
       'Implemented character combat for HIGAN, an Unreal Engine 5 action-game prototype, on the Gameplay Ability System - binding player input to abilities so a key press triggers the matching attack and animation.',
       'Built a data-driven skill-card system: Data Assets define the power, mana cost and associated ability of each card, separating skill configuration from implementation.',
       'Implemented the battle interface in UMG with C++ and Blueprints, and wired it to the combat and skill-selection flow.',
+      'Delivered a playable proof of concept that went on to receive an Epic MegaGrant and an MDEC Digital Content Grant.',
     ],
   },
 ];

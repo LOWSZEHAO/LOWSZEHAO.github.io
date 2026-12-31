@@ -1,14 +1,15 @@
 ---
 title: HIGAN
-tagline: Freelance gameplay programming on an Unreal Engine 5 action-game prototype — GAS-driven combat, a data-driven skill-card system, and the battle UI.
+tagline: Gameplay programming for ZyenArt Studio on an Unreal Engine 5 action game — GAS-driven combat, a data-driven skill-card system, and the battle UI.
 summary: >-
-  Freelance gameplay programmer on an Unreal Engine 5 action-game proof of concept.
+  Freelance gameplay programmer at ZyenArt Studio on an Unreal Engine 5 action game.
   Character combat built on the Gameplay Ability System, a skill-card system configured
-  through Data Assets, and the battle interface in UMG.
+  through Data Assets, and the battle interface in UMG. The proof of concept went on to
+  receive an Epic MegaGrant and an MDEC Digital Content Grant.
 category: Freelance — gameplay programming
 group: professional
-status: released
-statusLabel: Delivered — playable prototype
+status: in-progress
+statusLabel: Funded — Epic MegaGrant & MDEC Digital Content Grant
 order: 2
 featured: true
 
@@ -25,8 +26,8 @@ technologies:
   - Niagara
 
 role: >-
-  Freelance gameplay programmer. Character combat on GAS, the data-driven skill-card
-  system, and the battle interface.
+  Freelance gameplay programmer at ZyenArt Studio. Character combat on GAS, the
+  data-driven skill-card system, and the battle interface.
 
 cover: projects/higan/combat.jpg
 coverAlt: A masked character in the HIGAN prototype, surrounded by green ability effects.
@@ -50,11 +51,14 @@ links: []
 
 ## Overview
 
-A freelance contract as gameplay programmer on an Unreal Engine 5 action-game proof of
-concept. My work covered three areas: character combat, the skill system that drives it, and
-the interface the player uses to pick skills.
+A freelance contract as gameplay programmer at **ZyenArt Studio** on an Unreal Engine 5
+action game. My work covered three areas: character combat, the skill system that drives it,
+and the interface the player uses to pick skills.
 
-This was a team project. What is below is my own contribution; the source is the client's and
+The proof of concept went on to receive an **Epic MegaGrant** and an **MDEC Digital Content
+Grant**, and development is continuing.
+
+This was a team project. What is below is my own contribution; the source is the studio's and
 is not mine to publish.
 
 ## Technical implementation
